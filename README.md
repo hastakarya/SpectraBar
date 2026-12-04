@@ -29,7 +29,7 @@ From ♪ in the menu bar:
 
 - **Equalizer**: *Real sound* follows what the Mac plays; *Simulated* bounces to a fake beat and needs
   no audio permission.
-- **Style**: one of the five below.
+- **Style**: one of the six below.
 
 Both choices apply at once and are remembered.
 
